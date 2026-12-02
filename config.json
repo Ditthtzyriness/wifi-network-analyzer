@@ -1,0 +1,13 @@
+{
+  "app_name": "Wi-Fi Network & Spectrum Analyzer",
+  "version": "1.0.0",
+  "scan_timeout_sec": 8,
+  "default_web_port": 8090,
+  "security_weights": {
+    "WPA3": 100,
+    "WPA2": 85,
+    "WPA": 45,
+    "WEP": 15,
+    "OPEN": 10
+  }
+}
